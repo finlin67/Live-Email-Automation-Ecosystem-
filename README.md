@@ -1,11 +1,28 @@
-<div align="center">
+# Live Email Automation Ecosystem
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A production-ready SaaS premium dashboard component built with React, Framer Motion, and Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **Real-time Stats Engine**: Organic jittering revenue and performance metrics for a "live" feel.
+- **Animated Workflow**: Step-by-step visual flow with comet-particle animations and glow effects.
+- **Responsive Scaling**: Optimized to fit within a 600x600 container (Hero Tile) while remaining mobile-responsive.
+- **Glassmorphism Design**: Premium aesthetics using backdrop blurs, subtle borders, and deep gradients.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Usage
+Import the `LiveEmailAutomation` component into any React project. Ensure `framer-motion`, `lucide-react`, and `tailwindcss` are installed.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```tsx
+import LiveEmailAutomation from './Live-Email-Automation';
 
-</div>
+function Dashboard() {
+  return <LiveEmailAutomation />;
+}
+```
+
+## Icons Used (Lucide)
+- `Mail`: Template Creation
+- `Network`: Neural Intelligence Node
+- `BarChart3`: Performance Conversion
+- `Zap`: Real-time processing
+- `Edit3`, `Users`, `LineChart`, `CreditCard`: Feature Insights
+- `MousePointer2`, `Eye`, `Target`: Global Routing & Tracking
